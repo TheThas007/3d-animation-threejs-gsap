@@ -1,0 +1,8 @@
+node_modules/
+.venv/
+.remotion-tmp/
+out/
+backup/
+audio/_cache/
+*.log
+.DS_Store

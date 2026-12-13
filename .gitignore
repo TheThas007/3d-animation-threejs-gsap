@@ -1,0 +1,36 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Remotion / render temp
+.remotion-tmp/
+backup/
+audio/_cache/
+
+# Rendered outputs (large; regenerate with `npx remotion render`)
+out/
+*.mp4
+*.mov
+*.mkv
+
+# Generated mixed audio (regenerate with cartoon-short-kit/audio/<video>_mix.py)
+cartoon-short-kit/public/*/mix.wav
+**/*_mix.wav
+
+# Third-party skill repositories (cloned by the cartoon-short-studio skill)
+skills/
+
+# Local reference material (copyrighted reference clips / frames)
+referance/
+referance 2/
+
+# Logs & OS cruft
+*.log
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
