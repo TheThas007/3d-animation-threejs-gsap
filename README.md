@@ -1,6 +1,6 @@
 # 🎬 3D Animation with Three.js & GSAP
 
-![Three.js](https://img.shields.io/badge/Three.js-r187-black) ![React Three Fiber](https://img.shields.io/badge/React%20Three%20Fiber-9-61dafb) ![Remotion](https://img.shields.io/badge/Remotion-4.0-0B84F3) ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178c6)
+![Three.js](https://img.shields.io/badge/Three.js-r187-black) ![React Three Fiber](https://img.shields.io/badge/React%20Three%20Fiber-9-61dafb) ![Remotion](https://img.shields.io/badge/Remotion-4.0-0B84F3) ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178c6) ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg) [![Portfolio](https://img.shields.io/badge/Portfolio-thasz.dev-ff6b35)](https://www.thasz.dev/)
 
 > Open-source studio for making realistic **3D animation** videos with code — **Three.js**, React Three Fiber and Remotion.
 
@@ -80,6 +80,17 @@ ffmpeg -i out/railballast/video_raw.mp4 -i out/railballast/mix.wav `
 5. **CTA** — Subscribe · Follow · Share.
 
 See [`VIRAL_GROWTH_PLAYBOOK.md`](VIRAL_GROWTH_PLAYBOOK.md) for upload metadata and upcoming scripts.
+
+## 👤 Author
+
+**Selvanantham Thasmilan**
+
+- 🌐 Portfolio: [thasz.dev](https://www.thasz.dev/)
+- 🐙 GitHub: [@TheThas007](https://github.com/TheThas007)
+
+## 📄 License
+
+Released under the [MIT License](LICENSE) © 2026 Selvanantham Thasmilan.
 
 ## 🙏 Credits
 
