@@ -1,12 +1,12 @@
-# 🎬 Tamil 3D Science Shorts Studio
+# 🎬 Tamil 3D Video Animation Studio
 
 ![Remotion](https://img.shields.io/badge/Remotion-4.0-0B84F3) ![Three.js](https://img.shields.io/badge/Three.js-r187-black) ![React Three Fiber](https://img.shields.io/badge/React%20Three%20Fiber-9-61dafb) ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178c6) ![Language](https://img.shields.io/badge/Language-Tamil%20%7C%20English-orange)
 
-> **தமிழ் 3D அறிவியல் ஷார்ட்ஸ்** — open-source studio for making realistic 3D **Tamil science & engineering explainer shorts** with code (Remotion + Three.js).
+> **தமிழ் 3D வீடியோ அனிமேஷன்** — open-source studio for making realistic **3D video animation** (Tamil science & engineering explainer shorts) with code (Remotion + Three.js).
 
 Realistic **3D** vertical short-form videos (**YouTube Shorts · Instagram Reels · Facebook Reels**) that explain everyday engineering and science in simple **Tamil** with comedy — every video opens with a **0–3 second viral hook**.
 
-**Keywords:** Tamil shorts, Tamil science videos, 3D animation with code, Remotion template, Three.js video rendering, React Three Fiber, programmatic video generation, engineering explainers, YouTube Shorts automation, Instagram Reels 3D, Tamil voice-over, PBR rendering, vertical video 1440x2560.
+**Keywords:** Tamil 3D video animation, 3D animation with code, Tamil shorts, Tamil science videos, Remotion template, Three.js video rendering, React Three Fiber, programmatic video generation, engineering explainers, YouTube Shorts automation, Instagram Reels 3D, Tamil voice-over, PBR rendering, vertical video 1440x2560.
 
 Built with **Remotion + Three.js + React Three Fiber**, rendered at **2K vertical (1440×2560, 30 fps)** with PBR materials, image-based lighting, bloom and ACES tone mapping, plus a synthesized frame-synced SFX + ducked-music mix on top of the voice-over.
 
