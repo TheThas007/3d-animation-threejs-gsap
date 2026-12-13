@@ -1,16 +1,16 @@
-# 🎬 Tamil 3D Video Animation Studio
+# 🎬 3D Animation with Three.js & GSAP
 
-![Remotion](https://img.shields.io/badge/Remotion-4.0-0B84F3) ![Three.js](https://img.shields.io/badge/Three.js-r187-black) ![React Three Fiber](https://img.shields.io/badge/React%20Three%20Fiber-9-61dafb) ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178c6) ![Language](https://img.shields.io/badge/Language-Tamil%20%7C%20English-orange)
+![Three.js](https://img.shields.io/badge/Three.js-r187-black) ![React Three Fiber](https://img.shields.io/badge/React%20Three%20Fiber-9-61dafb) ![Remotion](https://img.shields.io/badge/Remotion-4.0-0B84F3) ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178c6)
 
-> **தமிழ் 3D வீடியோ அனிமேஷன்** — open-source studio for making realistic **3D video animation** (Tamil science & engineering explainer shorts) with code (Remotion + Three.js).
+> Open-source studio for making realistic **3D animation** videos with code — **Three.js**, React Three Fiber and Remotion.
 
-Realistic **3D** vertical short-form videos (**YouTube Shorts · Instagram Reels · Facebook Reels**) that explain everyday engineering and science in simple **Tamil** with comedy — every video opens with a **0–3 second viral hook**.
+Realistic **3D** vertical short-form animations (**YouTube Shorts · Instagram Reels · Facebook Reels**) that explain everyday engineering and science with comedy — every video opens with a **0–3 second hook**.
 
-**Keywords:** Tamil 3D video animation, 3D animation with code, Tamil shorts, Tamil science videos, Remotion template, Three.js video rendering, React Three Fiber, programmatic video generation, engineering explainers, YouTube Shorts automation, Instagram Reels 3D, Tamil voice-over, PBR rendering, vertical video 1440x2560.
+Rendered at **2K vertical (1440×2560, 30 fps)** with PBR materials, image-based lighting, bloom and ACES tone mapping, plus a synthesized frame-synced SFX + ducked-music mix on top of the voice-over.
 
-Built with **Remotion + Three.js + React Three Fiber**, rendered at **2K vertical (1440×2560, 30 fps)** with PBR materials, image-based lighting, bloom and ACES tone mapping, plus a synthesized frame-synced SFX + ducked-music mix on top of the voice-over.
+**Keywords:** 3D animation, Three.js animation, GSAP, React Three Fiber, Remotion template, 3D video animation with code, programmatic video generation, engineering explainers, YouTube Shorts automation, Instagram Reels 3D, PBR rendering, WebGL, vertical video 1440x2560.
 
-## 📺 Videos in this studio
+## 📺 Animations in this studio
 
 | Composition | Topic |
 | --- | --- |
@@ -20,10 +20,10 @@ Built with **Remotion + Three.js + React Three Fiber**, rendered at **2K vertica
 | `JcbShort` | JCB hydraulic arm |
 | `HeliShort` | Helicopter tail rotor |
 | `IranaimaduShort` | Iranaimadu tank, Kilinochchi |
-| `PambanShort` | Pamban sea bridge (Tamil) |
-| `PlaneDoorShort` | Why a plane door can't be opened mid-flight (English) |
+| `PambanShort` | Pamban sea bridge |
+| `PlaneDoorShort` | Why a plane door can't be opened mid-flight |
 | `ChickenShort` | "Last Chicken Piece" — 2D stickman comedy |
-| `RailBallastShort` | Why railway tracks use ballast stones — ஜல்லிக்கல் (Tamil) |
+| `RailBallastShort` | Why railway tracks use ballast stones |
 
 ## 🧱 Project layout
 
@@ -37,7 +37,7 @@ Built with **Remotion + Three.js + React Three Fiber**, rendered at **2K vertica
 │   ├── scripts/              # Still renderers, merge & QA scripts
 │   └── public/               # PBR textures, HDRIs, music beds
 ├── assets/                   # CC0 textures / HDRIs + CREDITS.md
-├── voice/                    # Tamil ElevenLabs voice-overs
+├── voice/                    # Voice-over recordings
 ├── VIRAL_GROWTH_PLAYBOOK.md  # Titles, captions, pinned comments, hashtags, next 0–3s hook scripts
 └── .agents/                  # Agent rules & skills for this workspace
 ```
@@ -74,7 +74,7 @@ ffmpeg -i out/railballast/video_raw.mp4 -i out/railballast/mix.wav `
 ## 🎯 Content formula
 
 1. **0–3 s hook** — shock / curiosity line + on-screen banner + instant SFX.
-2. **Simple explanation** — "வாங்க எப்படி இது ஒர்க் ஆகுதுன்னு பார்ப்போம்!" with a realistic 3D cutaway.
+2. **Simple explanation** — a realistic 3D cutaway that shows how it works.
 3. **Comedy beats** — relatable everyday jokes (empty wallet, ice-skating train, swimming-pool pothole…).
 4. **Checklist HUD** — `?` → `✓` items that keep viewers watching.
 5. **CTA** — Subscribe · Follow · Share.
